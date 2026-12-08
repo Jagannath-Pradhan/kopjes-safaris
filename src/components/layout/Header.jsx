@@ -8,6 +8,7 @@ export default function Header() {
     <header className="fixed inset-x-0 top-0 z-50 bg-night/85 text-stone backdrop-blur-md">
       <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 sm:px-8 xl:h-20">
         <Link href="/" className="font-display text-xl font-extrabold tracking-tight">
+        {/* <img src="/kopjes-safaris-sunset-wilderness-logo.png" alt={site.name} className="h-8 w-auto sm:h-10" /> */}
           {site.name}
         </Link>
         <nav aria-label="Primary" className="hidden xl:block">

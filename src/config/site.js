@@ -2,7 +2,7 @@ export const site = {
   name: "Kopjes Safaris",
   tagline: "Guided safaris across eastern and southern Africa",
   description:
-    "Small-group and private safaris in Kenya, Tanzania, Uganda, Botswana, Namibia and South Africa, led by guides who grew up in the bush.",
+    "Small-group and private safaris in Kenya, Tanzania, Botswana, Uganda, Rwanda, Namibia, Zimbabwe and Zambia, led by guides who grew up in the bush.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   contact: {
     email: "hello@kopjessafaris.com",

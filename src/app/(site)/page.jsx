@@ -46,7 +46,7 @@ export default async function HomePage() {
             Wake up where the herds are moving.
           </h1>
           <p className="mt-6 max-w-xl text-lg text-stone/90 sm:text-xl">
-            Small-group and private safaris across Kenya, Tanzania, Uganda, Botswana, Namibia and South Africa, led by guides who grew up in the bush.
+            Small-group and private safaris across Kenya, Tanzania, Botswana, Uganda, Rwanda, Namibia, Zimbabwe and Zambia, led by guides who grew up in the bush.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="/itineraries">Browse itineraries</Button>
