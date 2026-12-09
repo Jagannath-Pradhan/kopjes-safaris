@@ -184,12 +184,12 @@ export default async function Footer() {
       </Container>
 
       {/* Oversized wordmark */}
-      <p
+      {/* <p
         aria-hidden="true"
         className="pointer-events-none select-none whitespace-nowrap text-center font-display text-[30vw] font-extrabold leading-[0.8] text-stone/[0.05]"
       >
         Kopje
-      </p>
+      </p> */}
 
       {/* Bottom bar */}
       <div className="relative border-t border-stone/15">
