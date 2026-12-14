@@ -5,11 +5,6 @@ import { site } from "@/config/site";
 import { getDestinations } from "@/lib/repositories/destinations";
 import { IMG } from "@/lib/data/images";
 
-export const metadata = {
-  title: "Contact us",
-  description: "Talk to a safari planner in Nairobi by email, phone or the enquiry form.",
-};
-
 export default async function ContactPage({ searchParams }) {
   const { trip } = await searchParams;
   const destinations = await getDestinations();
@@ -19,7 +14,6 @@ export default async function ContactPage({ searchParams }) {
     <>
       <PageHero title="Talk to a planner" intro="We reply to every message within one working day." image={IMG.savanna} />
       <Container className="grid gap-14 py-16 sm:py-24 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
-        {/* <address className="not-italic"> */}
         <address className="not-italic self-start lg:sticky lg:top-24">
           <h2 className="text-3xl font-bold">Our Nairobi office</h2>
           <dl className="mt-8 space-y-6">
@@ -37,3 +31,8 @@ export default async function ContactPage({ searchParams }) {
     </>
   );
 }
+
+export const metadata = {
+  title: "Contact us",
+  description: "Talk to a safari planner in Nairobi by email, phone or the enquiry form.",
+};
