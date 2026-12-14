@@ -41,7 +41,7 @@ export default async function HomePage() {
         overlay="bg-gradient-to-t from-night/90 via-night/35 to-night/40"
         className="text-stone"
       >
-        <Container className="flex min-h-[100svh] flex-col justify-end pb-14 pt-32 sm:pb-24">
+        <Container className="flex min-h-svh flex-col justify-end pb-14 pt-32 sm:pb-24">
           <h1 className="max-w-5xl text-5xl font-extrabold leading-[1.02] sm:text-7xl lg:text-8xl">
             Wake up where the herds are moving.
           </h1>

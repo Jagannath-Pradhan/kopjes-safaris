@@ -25,7 +25,7 @@ export default async function TailorMadePage({ searchParams }) {
     <>
       <PageHero title="A safari built around you" intro="Private vehicle, your dates, your pace." image={IMG.camp} />
       <Container className="grid gap-14 py-16 sm:py-24 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
-        <div>
+        <div className="not-italic self-start lg:sticky lg:top-24">
           <h2 className="text-3xl font-bold sm:text-4xl">How it works</h2>
           <ol className="mt-8 space-y-7">
             {steps.map((s, i) => (
