@@ -142,7 +142,7 @@ export default async function Footer() {
           </ul>
         </div>
 
-        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:col-span-8 lg:pl-8">
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:col-span-8 lg:pl-8 ">
           <Column title="Destinations">
             <ul className="space-y-3">
               {destinations.map((d) => (
@@ -195,7 +195,13 @@ export default async function Footer() {
       <div className="relative border-t border-stone/15">
         <Container className="flex flex-col items-start gap-3 py-6 text-sm text-stone/60 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            &copy; {new Date().getFullYear()} {site.name}. Licensed and insured safari operator.
+            {/* &copy; {new Date().getFullYear()} {site.name}. Licensed and insured safari operator. */}
+            &copy; {new Date().getFullYear()} {site.name}. All rights reserved. 
+          </p>
+          <p>
+            Designed and developed by <a href={site.author.url} target="_blank" rel="noopener noreferrer" className="font-medium text-stone/80 transition-colors hover:text-gold">
+              {site.author.name}
+            </a>
           </p>
           <a href="#" className="font-medium text-stone/80 transition-colors hover:text-gold">
             Back to top
