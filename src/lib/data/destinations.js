@@ -101,7 +101,7 @@ const destinations = [
       "Volcanoes National Park is one of Africa's most extraordinary wildlife destinations, protecting mountain gorillas across the mist-covered slopes of the Virunga Mountains.",
       "Trek through lush bamboo forests with experienced guides, encounter a habituated gorilla family and discover the conservation work protecting these remarkable primates."
     ],
-    image: IMG.camp,
+    image: IMG.zebra,
     gallery: [IMG.savanna, IMG.giraffe, IMG.elephant],
     highlights: ["Mountain gorilla trekking", "Golden monkey tracking", "Virunga volcano hikes", "Dian Fossey research history"],
     wildlife: ["Mountain gorilla", "Golden monkey", "Forest elephant", "Buffalo", "Forest hog"],
@@ -159,7 +159,7 @@ const destinations = [
   {
     id: "dst_south_luangwa",
     slug: "south-luangwa",
-    name: "South Luangwa National Park",
+    name: "South Luangwa NP",
     country: "Zambia",
     tagline: "The birthplace of walking safaris",
     summary: "Discover untouched wilderness, exceptional leopard sightings and unforgettable walking safaris.",

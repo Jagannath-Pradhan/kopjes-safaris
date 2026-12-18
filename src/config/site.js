@@ -21,6 +21,10 @@ export const site = {
     { name: "YouTube", href: "https://youtube.com/@kopjesafaris", icon: "youtube" },
     { name: "WhatsApp", href: "https://wa.me/254700000000", icon: "whatsapp" },
   ],
+  legal: [
+    { href: "/privacy-policy", label: "Privacy Policy" },
+    { href: "/terms-and-conditions", label: "Terms & Conditions" },
+  ],
   nav: [
     { href: "/destinations", label: "Destinations" },
     { href: "/itineraries", label: "Itineraries" },
