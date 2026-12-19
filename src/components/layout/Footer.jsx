@@ -196,16 +196,28 @@ export default async function Footer() {
         <Container className="flex flex-col items-start gap-3 py-6 text-sm text-stone/60 sm:flex-row sm:items-center sm:justify-between">
           <p>
             {/* &copy; {new Date().getFullYear()} {site.name}. Licensed and insured safari operator. */}
-            &copy; {new Date().getFullYear()} {site.name}. All rights reserved. 
+            &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
           <p>
             Designed and developed by <a href={site.author.url} target="_blank" rel="noopener noreferrer" className="font-medium text-stone/80 transition-colors hover:text-gold">
               {site.author.name}
             </a>
           </p>
-          <a href="#" className="font-medium text-stone/80 transition-colors hover:text-gold">
-            Back to top
-          </a>
+
+          <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            {site.legal.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="transition-colors hover:text-gold">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <a href="#" className="font-medium text-stone/80 transition-colors hover:text-gold">
+                Back to top
+              </a>
+            </li>
+          </ul>
         </Container>
       </div>
     </footer>
