@@ -1,10 +1,11 @@
 import Link from "next/link";
 import SafeImage from "@/components/ui/SafeImage";
+import { destinationHref } from "@/lib/routes";
 
 export default function DestinationCard({ destination, className = "", sizes = "(min-width: 1024px) 33vw, 100vw", priority = false }) {
   return (
     <Link
-      href={`/destinations/${destination.slug}`}
+      href={destinationHref(destination)} 
       className={`group relative block min-h-80 overflow-hidden rounded-2xl bg-night text-stone ${className}`}
     >
       <SafeImage

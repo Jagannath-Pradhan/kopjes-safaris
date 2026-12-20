@@ -7,6 +7,7 @@ import CtaBand from "@/components/sections/CtaBand";
 import { getItinerary, getItineraries } from "@/lib/repositories/itineraries";
 import { getDestinations } from "@/lib/repositories/destinations";
 import { formatPrice } from "@/lib/utils";
+import { destinationHref } from "@/lib/routes";
 
 export const revalidate = 3600;
 
@@ -83,7 +84,7 @@ export default async function ItineraryPage({ params }) {
           <ul className="mt-6 space-y-2 text-sm text-stone/75">
             {places.map((p) => (
               <li key={p.id}>
-                <Link href={`/destinations/${p.slug}`} className="underline underline-offset-4 hover:text-gold">
+                <Link href={destinationHref(p)} className="underline underline-offset-4 hover:text-gold">
                   About {p.name}
                 </Link>
               </li>

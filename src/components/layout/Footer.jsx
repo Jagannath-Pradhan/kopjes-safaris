@@ -65,7 +65,8 @@ import { site } from "@/config/site";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import SocialIcon from "@/components/ui/SocialIcon";
-import { getDestinations } from "@/lib/repositories/destinations";
+import { getCountries } from "@/lib/repositories/countries";
+import { countryHref } from "@/lib/routes";
 
 const planLinks = [
   { href: "/itineraries", label: "Itineraries" },
@@ -91,7 +92,7 @@ function Column({ title, children }) {
 // Server component. Destination links come from the repository, so anything the
 // admin publishes later shows up here without a code change.
 export default async function Footer() {
-  const destinations = await getDestinations();
+  const countries = await getCountries();
   const { contact, socials } = site;
   const tel = contact.phone.replace(/\s/g, "");
 
@@ -145,11 +146,9 @@ export default async function Footer() {
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:col-span-8 lg:pl-8 ">
           <Column title="Destinations">
             <ul className="space-y-3">
-              {destinations.map((d) => (
-                <li key={d.id}>
-                  <Link href={`/destinations/${d.slug}`} className={linkClass}>
-                    {d.name}
-                  </Link>
+              {countries.map((c) => (                                   // was destinations.map((d) => (
+                <li key={c.id}>
+                  <Link href={countryHref(c)} className={linkClass}>{c.name}</Link>
                 </li>
               ))}
             </ul>

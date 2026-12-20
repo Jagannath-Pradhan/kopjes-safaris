@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageHero from "@/components/ui/PageHero";
 import Container from "@/components/ui/Container";
@@ -17,13 +18,14 @@ export const revalidate = 3600;
 // SSG: pre-render every published destination. Slugs added later by the admin are
 // rendered on first request (dynamicParams defaults to true) and then cached.
 export async function generateStaticParams() {
-  return (await getDestinations()).map((d) => ({ slug: d.slug }));
+  return (await getDestinations()).map((d) => ({ country: d.countrySlug, slug: d.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const { slug } = await params;
+  const { country, slug } = await params;
   const d = await getDestination(slug);
-  if (!d) return {};
+  if (!d || d.countrySlug !== country) return {};
+
   return {
     title: `${d.name}, ${d.country}`,
     description: d.summary,
@@ -32,9 +34,9 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function DestinationPage({ params }) {
-  const { slug } = await params;
+  const { country, slug } = await params;
   const destination = await getDestination(slug);
-  if (!destination) notFound();
+  if (!destination || destination.countrySlug !== country) notFound();
 
   const [itineraries, activities] = await Promise.all([
     getItineraries({ destination: slug }),
@@ -45,6 +47,9 @@ export default async function DestinationPage({ params }) {
     <>
       <PageHero title={destination.name} intro={destination.tagline} image={destination.image} alt={`${destination.name}, ${destination.country}`}>
         <p className="mt-4 text-stone/75">{destination.country}</p>
+        <Link href={`/destinations/${destination.countrySlug}`} className="mt-4 w-fit text-stone/80 underline underline-offset-4 hover:text-gold">
+          More in {destination.country}
+        </Link>
       </PageHero>
 
       <Container className="grid gap-12 py-16 sm:py-24 lg:grid-cols-[1fr_20rem] lg:gap-20">

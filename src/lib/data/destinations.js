@@ -7,6 +7,7 @@ const destinations = [
     slug: "serengeti",
     name: "Serengeti",
     country: "Tanzania",
+    countrySlug: "tanzania",
     tagline: "Endless plains and the Great Migration",
     summary: "Over a million wildebeest, a dense lion population and horizons that disappear into grass.",
     description: [
@@ -29,6 +30,7 @@ const destinations = [
     slug: "maasai-mara",
     name: "Maasai Mara",
     country: "Kenya",
+    countrySlug: "kenya",
     tagline: "Big cats, dramatic skies and the Mara River",
     summary: "Compact, rich in predators and run alongside Maasai-owned conservancies.",
     description: [
@@ -51,6 +53,7 @@ const destinations = [
     slug: "okavango-delta",
     name: "Okavango Delta",
     country: "Botswana",
+    countrySlug: "botswana",
     tagline: "Water, islands and silence",
     summary: "A flood-fed wilderness explored by mokoro canoe, on foot and from the air.",
     description: [
@@ -73,6 +76,7 @@ const destinations = [
     slug: "bwindi",
     name: "Bwindi Impenetrable Forest",
     country: "Uganda",
+    countrySlug: "uganda",
     tagline: "An hour with mountain gorillas",
     summary: "Trek through cloud forest to sit near a gorilla family. Permits sell out early.",
     description: [
@@ -95,6 +99,7 @@ const destinations = [
     slug: "volcanoes-national-park",
     name: "Volcanoes National Park",
     country: "Rwanda",
+    countrySlug: "rwanda",
     tagline: "Into the misty home of mountain gorillas",
     summary: "A remarkable rainforest experience surrounded by volcanic peaks and endangered mountain gorillas.",
     description: [
@@ -117,6 +122,7 @@ const destinations = [
     slug: "etosha",
     name: "Etosha",
     country: "Namibia",
+    countrySlug: "namibia",
     tagline: "A vast white pan and floodlit waterholes",
     summary: "Self-drive friendly, with waterholes that bring the animals to you.",
     description: [
@@ -139,6 +145,7 @@ const destinations = [
     slug: "victoria-falls",
     name: "Victoria Falls",
     country: "Zimbabwe",
+    countrySlug: "zimbabwe",
     tagline: "The smoke that thunders",
     summary: "Experience one of the world's greatest waterfalls, surrounded by rainforest and thrilling adventures.",
     description: [
@@ -161,6 +168,7 @@ const destinations = [
     slug: "south-luangwa",
     name: "South Luangwa NP",
     country: "Zambia",
+    countrySlug: "zambia",
     tagline: "The birthplace of walking safaris",
     summary: "Discover untouched wilderness, exceptional leopard sightings and unforgettable walking safaris.",
     description: [

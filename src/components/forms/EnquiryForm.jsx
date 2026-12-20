@@ -3,6 +3,7 @@
 import { useActionState } from "react";
 import { submitEnquiry } from "@/lib/actions/enquiries";
 import { MONTHS } from "@/lib/utils";
+import Link from "next/link";
 
 const initialState = { status: "idle", errors: {}, message: "" };
 const interests = ["Big cats", "Migration", "Gorillas", "Photography", "Walking", "Family friendly", "Honeymoon", "Culture"];
@@ -124,10 +125,17 @@ export default function EnquiryForm({ type = "contact", destinations = [], defau
             {state.message}
           </p>
         )}
+        <p className="mb-4 text-sm text-muted">
+          By sending this form you agree to our{" "}
+          <Link href="/privacy-policy" className="font-medium text-night underline underline-offset-4">
+            Privacy Policy
+          </Link>
+          .
+        </p>
         <button
           type="submit"
           disabled={pending}
-          className="rounded-full bg-night px-8 py-3.5 font-semibold text-stone transition-colors hover:bg-acacia disabled:opacity-60"
+          className="rounded-full bg-night px-8 py-3.5 font-semibold text-stone transition-colors hover:bg-acacia disabled:opacity-60 cursor-pointer"
         >
           {pending ? "Sending..." : tailor ? "Send my trip request" : "Send enquiry"}
         </button>
