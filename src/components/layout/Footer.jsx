@@ -146,7 +146,7 @@ export default async function Footer() {
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:col-span-8 lg:pl-8 ">
           <Column title="Destinations">
             <ul className="space-y-3">
-              {countries.map((c) => (                                   // was destinations.map((d) => (
+              {countries.map((c) => (                                   
                 <li key={c.id}>
                   <Link href={countryHref(c)} className={linkClass}>{c.name}</Link>
                 </li>

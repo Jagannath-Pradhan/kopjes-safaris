@@ -16,7 +16,7 @@ export default function DestinationCard({ destination, className = "", sizes = "
         priority={priority}
         className="object-cover transition-transform duration-700 group-hover:scale-105"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-night/90 via-night/20 to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-t from-night/90 via-night/20 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 p-6">
         <p className="text-sm text-stone/80">{destination.country}</p>
         <h3 className="mt-1 text-2xl font-bold sm:text-3xl">{destination.country}</h3>

@@ -5,7 +5,7 @@ import { formatPrice } from "@/lib/utils";
 export default function ItineraryCard({ itinerary }) {
   return (
     <article className="group flex flex-col">
-      <Link href={`/itineraries/${itinerary.slug}`} className="relative block aspect-[4/3] overflow-hidden rounded-2xl bg-night">
+      <Link href={`/itineraries/${itinerary.slug}`} className="relative block aspect-4/3 overflow-hidden rounded-2xl bg-night">
         <SafeImage
           src={itinerary.image}
           alt=""
