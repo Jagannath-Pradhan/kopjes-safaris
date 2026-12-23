@@ -124,34 +124,7 @@ const itineraries = [
     featured: false,
     published: true,
     order: 4,
-  },
-  {
-    id: "itn_kruger_family",
-    slug: "kruger-family-safari",
-    title: "Kruger Family Safari",
-    destinations: ["kruger"],
-    nights: 5,
-    priceFrom: 3680,
-    pace: "Relaxed",
-    groupSize: "Families of 3 to 8",
-    bestSeason: "April to October",
-    summary: "A malaria-free, child-friendly week with junior ranger sessions and short drives.",
-    image: IMG.zebra,
-    highlights: ["Malaria-free lodge", "Junior ranger programme", "Private family vehicle"],
-    days: [
-      day(1, "Johannesburg to the bush", "A short flight to the reserve and a first look around camp.", "Family lodge"),
-      day(2, "First game drive", "Shorter drives with plenty of stops, and a kids' tracking session.", "Family lodge"),
-      day(3, "Rhino and elephants", "A full morning drive and a pool afternoon.", "Family lodge"),
-      day(4, "Bush walk and bird hide", "A gentle walk with a ranger, then a hide watch.", "Family lodge"),
-      day(5, "Final drive", "One more drive, then a farewell dinner under the stars.", "Family lodge"),
-      day(6, "Fly home", "Return flight to Johannesburg.", null),
-    ],
-    included,
-    excluded,
-    featured: false,
-    published: true,
-    order: 5,
-  },
+  }
 ];
 
 export default itineraries;
