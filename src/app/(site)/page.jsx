@@ -17,7 +17,7 @@ import { IMG } from "@/lib/data/images";
 export const revalidate = 3600;
 
 const promises = [
-  { title: "Guides who live here", text: "Every guide is Kenyan, Tanzanian, Batswana, Namibian, South African or Ugandan, KATO or FGASA certified, and has years of tracking behind them." },
+  { title: "Guides who live here", text: "Every guide is Kenyan, Tanzanian, Batswana, Namibian, Ugandan, Rwandan, Zimbabwen or Zambian, KATO or FGASA certified, and has years of tracking behind them." },
   { title: "Small by design", text: "Camps of twelve guests or fewer, and vehicles that carry at most six, so you are never watching over someone's shoulder." },
   { title: "Money that stays local", text: "Our camps are in community and private conservancies. Fees go to the people and land that protect the wildlife." },
 ];
@@ -61,7 +61,7 @@ export default async function HomePage() {
         <Container>
           <SectionHeading
             title="Where we go"
-            intro="Six places we know well, each at its best at a different time of year."
+            intro="Eight places we know well, each at its best at a different time of year."
             href="/destinations"
             linkLabel="See all destinations"
           />
