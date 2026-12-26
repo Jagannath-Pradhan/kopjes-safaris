@@ -31,6 +31,11 @@ export default function EnquiryForm({ type = "contact", destinations = [], defau
   const [state, formAction, pending] = useActionState(submitEnquiry, initialState);
   const tailor = type === "tailor-made";
 
+  const groups = destinations.reduce((acc, d) => {
+    (acc[d.country] ??= []).push(d);
+    return acc;
+  }, {});
+
   if (state.status === "success") {
     return (
       <div role="status" className="rounded-2xl bg-acacia p-8 text-stone">
@@ -78,10 +83,10 @@ export default function EnquiryForm({ type = "contact", destinations = [], defau
       <Field label="Destination you are most interested in" name="destination">
         <select id="destination" name="destination" className={field} defaultValue={defaultDestination}>
           <option value="">Open to suggestions</option>
-          {destinations.map((d) => (
-            <option key={d.slug} value={d.slug}>
-              {d.name}, {d.country}
-            </option>
+          {Object.entries(groups).map(([country, places]) => (
+            <optgroup key={country} label={country}>
+              {places.map((d) => <option key={d.slug} value={d.slug}>{d.name}</option>)}
+            </optgroup>
           ))}
         </select>
       </Field>

@@ -3,7 +3,7 @@ import PageHero from "@/components/ui/PageHero";
 import MonthStrip from "@/components/ui/MonthStrip";
 import CtaBand from "@/components/sections/CtaBand";
 import { guide } from "@/lib/data/guide";
-import { getDestinations } from "@/lib/repositories/destinations";
+import { getCountries } from "@/lib/repositories/countries";
 import { IMG } from "@/lib/data/images";
 
 export const revalidate = 3600;
@@ -13,7 +13,7 @@ export const metadata = {
 };
 
 export default async function TravelGuidePage() {
-  const destinations = await getDestinations();
+  const countries = await getCountries();
   return (
     <>
       <PageHero title="Travel guide" intro="Practical answers before you book." image={IMG.zebra} />
@@ -21,11 +21,11 @@ export default async function TravelGuidePage() {
         <section aria-labelledby="when">
           <h2 id="when" className="text-3xl font-bold sm:text-4xl">When to go</h2>
           <div className="mt-8 space-y-8">
-            {destinations.map((d) => (
-              <div key={d.id}>
-                <h3 className="text-xl font-bold">{d.name}, {d.country}</h3>
-                <p className="mt-1 text-muted">{d.bestTime}.</p>
-                <div className="mt-3"><MonthStrip best={d.bestMonths} /></div>
+            {countries.map((c) => (
+              <div key={c.id}>
+                <h3 className="text-xl font-bold">{c.name}</h3>
+                <p className="mt-1 text-muted">{c.bestTime}.</p>
+                <div className="mt-3"><MonthStrip best={c.bestMonths} /></div>
               </div>
             ))}
           </div>
