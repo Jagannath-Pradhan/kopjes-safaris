@@ -148,6 +148,45 @@ const destinations = [
     bestMonths: [6, 7, 8, 9, 10, 11], bestTime: "June to November, in the dry months",
     idealFor: ["Solitude", "Big cats", "Experienced safari-goers"],
   }),
+    tanzania({
+    slug: "arusha", name: "Arusha National Park",
+    tagline: "Lakes, forest and a mountain, close to town",
+    summary: "A small park with three landscapes: the Ngurdoto Crater, the Momella Lakes and Mount Meru.",
+    description: [
+      "Arusha National Park is only about an hour from Arusha town, so it fits a first or last day easily. Its lakes hold flamingos and hippos, and its forests are home to black-and-white colobus monkeys.",
+      "Walking safaris and canoe trips are allowed here, and Mount Meru (4,566 metres) offers a three to four day climb that makes good acclimatisation for Kilimanjaro.",
+    ],
+    highlights: ["Walking safaris", "Canoeing on the Momella Lakes", "Ngurdoto Crater viewpoint", "Mount Meru climb"],
+    wildlife: ["Colobus monkey", "Giraffe", "Buffalo", "Hippo", "Flamingo", "Warthog"],
+    bestMonths: [1, 2, 6, 7, 8, 9, 10, 12], bestTime: "June to October and December to February, the drier months",
+    idealFor: ["First or last day", "Walkers", "Kilimanjaro preparation"],
+  }),
+  tanzania({
+    slug: "mikumi", name: "Mikumi National Park",
+    tagline: "An easy safari from Dar es Salaam",
+    summary: "A floodplain park on the southern circuit, reachable from the coast by road or a short flight.",
+    description: [
+      "Mikumi centres on the open Mkata floodplain, where giraffe, zebra, buffalo and elephants graze in view of the road. Lions are often seen resting in the grass, and hippo pools make good stops.",
+      "It is a practical choice if you are starting in Dar es Salaam and want a safari without a long flight, and it combines well with Nyerere or Ruaha.",
+    ],
+    highlights: ["Mkata floodplain drives", "Hippo pools", "Lion sightings", "Easy access from Dar es Salaam"],
+    wildlife: ["Lion", "Elephant", "Giraffe", "Zebra", "Buffalo", "Hippo"],
+    bestMonths: JUN_OCT, bestTime: "June to October, in the dry season",
+    idealFor: ["Short safaris", "Starting from Dar es Salaam", "Southern circuit routes"],
+  }),
+  tanzania({
+    slug: "mkomazi", name: "Mkomazi National Park",
+    tagline: "Rhinos and wild dogs in the north-east",
+    summary: "A quiet dry-bush park on the Kenyan border, known for its rhino sanctuary and wild dog programme.",
+    description: [
+      "Mkomazi lies between the Pare and Usambara mountains and joins Kenya's Tsavo West, so it forms part of one large ecosystem. It sees very few visitors.",
+      "The park runs a black rhino sanctuary and an African wild dog conservation programme, and its dry bush holds species such as gerenuk and lesser kudu.",
+    ],
+    highlights: ["Black rhino sanctuary", "African wild dog programme", "Dry-bush birdlife", "Pare and Usambara mountain views"],
+    wildlife: ["Black rhino", "African wild dog", "Elephant", "Giraffe", "Lesser kudu", "Gerenuk"],
+    bestMonths: [1, 2, 6, 7, 8, 9, 10], bestTime: "June to October and January to February, the drier months",
+    idealFor: ["Solitude", "Conservation-minded guests", "Combining with Tsavo or the Usambaras"],
+  }),
 
   // ---------------- KENYA ----------------
   kenya({
