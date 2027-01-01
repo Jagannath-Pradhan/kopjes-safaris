@@ -73,6 +73,7 @@ export default async function ItineraryPage({ params }) {
           <p className="font-display text-4xl font-extrabold">{formatPrice(itinerary.priceFrom)}</p>
           <p className="text-sm text-stone/65">per person, sharing a room</p>
           <dl className="mt-6 space-y-4 border-t border-stone/15 pt-6">
+          <div className="flex justify-between gap-4"><dt className="text-stone/65">Countries</dt><dd className="text-right font-semibold">{itinerary.countryNames.join(", ")}</dd></div>
             <div className="flex justify-between gap-4"><dt className="text-stone/65">Length</dt><dd className="font-semibold">{itinerary.nights} nights</dd></div>
             <div className="flex justify-between gap-4"><dt className="text-stone/65">Pace</dt><dd className="font-semibold">{itinerary.pace}</dd></div>
             <div className="flex justify-between gap-4"><dt className="text-stone/65">Group</dt><dd className="font-semibold">{itinerary.groupSize}</dd></div>

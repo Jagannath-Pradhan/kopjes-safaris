@@ -52,6 +52,16 @@ export default async function CountryPage({ params }) {
           </div>
         )}
       </Container>
+      {itineraries.length > 0 && (
+  <section className="bg-sage py-16 sm:py-24">
+    <Container>
+      <SectionHeading title={`${country.name} itineraries`} href={`/itineraries?country=${country.slug}`} linkLabel="See all and filter" />
+      <div className="mt-10 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        {itineraries.slice(0, 3).map((i) => <ItineraryCard key={i.id} itinerary={i} />)}
+      </div>
+    </Container>
+  </section>
+)}
       <CtaBand />
     </>
   );

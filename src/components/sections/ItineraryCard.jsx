@@ -18,6 +18,12 @@ export default function ItineraryCard({ itinerary }) {
         <p>{itinerary.nights} nights</p>
         <p>From {formatPrice(itinerary.priceFrom)} per person</p>
       </div>
+      {itinerary.countryNames?.length > 0 && (
+        <p className="mt-3 text-sm font-medium text-acacia">
+          {itinerary.countryNames.join(" and ")}
+          {itinerary.isCombo && " (multi-country)"}
+        </p>
+      )}
       <h3 className="mt-1 text-2xl font-bold">
         <Link href={`/itineraries/${itinerary.slug}`} className="hover:text-acacia">
           {itinerary.title}
